@@ -1,4 +1,4 @@
-mod sleep {
+pub mod sleep {
     use std::io;
 
     pub fn sleep(time: u64, dw: &str) -> Result<(), io::Error> {
